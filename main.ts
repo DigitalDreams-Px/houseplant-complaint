@@ -1,3 +1,5 @@
+// Entry: one-line complaint from a neglected houseplant.
+// Second message: small edit to record the line's intent and keep the output unchanged.
 // The Houseplant's Complaint, One Line — a make.fun bounty entry.
 //
 // One text message, one line: what a houseplant sends its owner after
